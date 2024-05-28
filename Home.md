@@ -1,4 +1,6 @@
 # Programme 1000 TechLeaders
+![WhatsApp Image 2024-05-27 at 22 27 50](https://github.com/1000TechLeaders/.github/assets/36333565/26e4ce78-7a9a-4eb6-a175-b130fc34a87c)
+
 
 ## Objectif du Programme
 
